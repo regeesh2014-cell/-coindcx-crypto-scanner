@@ -1,0 +1,1 @@
+# -coindcx-crypto-scanner
